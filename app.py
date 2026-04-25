@@ -18,6 +18,7 @@ openai = project.get_openai_client()
 
 # Run a responses API call
 response = openai.responses.create(
+    # conversationはここでは渡していない
     model="gpt-4.1",  # supports all Foundry direct models
     input="hello! answer in Japanese",
 )
